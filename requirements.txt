@@ -1,0 +1,24 @@
+# Core app
+streamlit
+langchain
+langgraph
+mcp
+langchain-mcp-adapters
+langchain-community
+pypdf
+tiktoken
+python-dotenv
+
+# Model providers
+openai                # OpenAI API + OpenRouter (uses OpenAI-compatible API)
+ollama                # Python client for Ollama local models
+requests              # often needed for local HTTP API calls
+websocket-client      # if using WebSocket streaming for LM Studio
+
+# Local vector store
+faiss-cpu
+
+# Optional server frameworks (if exposing MCP tools)
+fastapi
+uvicorn[standard]
+pydantic
